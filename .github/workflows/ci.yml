@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Testes
+        run: |
+          chmod +x bin/ara673
+          ./bin/ara673 --version
+          node --test tests/*.test.ts
+      - name: Demonstração determinística
+        run: ./bin/ara673 demo
+      - name: Gráfico determinístico
+        run: |
+          ./bin/ara673 grafico > /tmp/ara673-grafico.svg
+          diff assets/grafico.svg /tmp/ara673-grafico.svg
+      - name: Comando principal no exemplo
+        run: |
+          ./bin/ara673 recalcular exemplo/planilha.json
+          ./bin/ara673 exportar exemplo/planilha.json
