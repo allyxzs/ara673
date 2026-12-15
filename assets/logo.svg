@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="ARA 673 Planilha Viva">
+  <rect width="240" height="240" rx="28" fill="#eef0d8"/>
+  <rect x="18" y="168" width="204" height="54" rx="8" fill="#6e4f2e" stroke="#8a6d3b" stroke-width="6"/>
+  <circle cx="52" cy="190" r="3" fill="#543c22"/><circle cx="110" cy="202" r="3" fill="#543c22"/>
+  <circle cx="170" cy="188" r="3" fill="#543c22"/><circle cx="82" cy="210" r="3" fill="#543c22"/>
+  <path d="M70 168 C66 130 74 112 70 84" stroke="#4a7c3a" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <ellipse cx="52" cy="108" rx="20" ry="10" fill="#5d9448" transform="rotate(-32 52 108)"/>
+  <ellipse cx="90" cy="96" rx="20" ry="10" fill="#5d9448" transform="rotate(32 90 96)"/>
+  <circle cx="70" cy="76" r="13" fill="#e8a13a" stroke="#c97b2d" stroke-width="4" stroke-dasharray="4 4"/>
+  <rect x="40" y="176" width="60" height="26" rx="3" fill="#c9a86a" stroke="#8a6d3b" stroke-width="2"/>
+  <text x="70" y="194" text-anchor="middle" font-family="monospace" font-size="15" fill="#4a3a1e">=SOMA</text>
+  <g transform="rotate(-24 168 92)">
+    <path d="M138 96 L108 60 L122 50 L152 80 Z" fill="#7a8b6f" stroke="#4c5a44" stroke-width="4"/>
+    <circle cx="113" cy="54" r="11" fill="#93a487" stroke="#4c5a44" stroke-width="4"/>
+    <path d="M146 52 h58 l8 62 a7 7 0 0 1 -7 8 h-54 a7 7 0 0 1 -7 -8 Z" fill="#8fa382" stroke="#4c5a44" stroke-width="4"/>
+    <path d="M204 60 q34 6 27 36 q-5 21 -26 21" fill="none" stroke="#4c5a44" stroke-width="7"/>
+    <path d="M152 52 q26 -30 52 0" fill="none" stroke="#4c5a44" stroke-width="7"/>
+    <rect x="143" y="74" width="68" height="10" fill="#6b7d60"/>
+  </g>
+  <g fill="#3a6b8c">
+    <circle cx="96" cy="86" r="4"/><circle cx="82" cy="104" r="4"/><circle cx="104" cy="116" r="4"/>
+    <circle cx="70" cy="126" r="4"/><circle cx="92" cy="140" r="4"/>
+  </g>
+  <text x="168" y="152" text-anchor="middle" font-family="Georgia, serif" font-size="21" font-weight="bold" fill="#33401f">673</text>
+</svg>

@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="848" height="420" viewBox="0 0 848 420" role="img">
+<rect width="848" height="420" fill="#f7f2df"/>
+<text x="32" y="40" font-family="Georgia, serif" font-size="24" fill="#33401f">ARA 673 · Planilha Viva — o canteiro da demo</text>
+<text x="32" y="64" font-family="monospace" font-size="13" fill="#6b6248">Colheita da horta comunitária (demo simulada) · altura da muda ∝ valor da célula</text>
+<rect x="0" y="330" width="848" height="90" fill="#6e4f2e"/>
+<rect x="0" y="330" width="848" height="8" fill="#543c22"/>
+<path d="M 52 330 C 48 299.5, 56 299.5, 52 269" stroke="#4a7c3a" stroke-width="4" fill="none" stroke-linecap="round"/>
+<ellipse cx="41" cy="285" rx="12" ry="6" fill="#4a7c3a" transform="rotate(-32 41 285)"/>
+<ellipse cx="63" cy="277" rx="12" ry="6" fill="#4a7c3a" transform="rotate(32 63 277)"/>
+<circle cx="52" cy="269" r="6" fill="#4a7c3a"/>
+<text x="52" y="255" text-anchor="middle" font-family="monospace" font-size="12" fill="#33401f">18,5kg</text>
+<rect x="27" y="344" width="50" height="30" rx="3" fill="#c9a86a" stroke="#8a6d3b"/>
+<text x="52" y="363" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#4a3a1e">tomate_kg</text>
+<path d="M 108 330 C 104 308.5, 112 308.5, 108 287" stroke="#4a7c3a" stroke-width="4" fill="none" stroke-linecap="round"/>
+<ellipse cx="97" cy="303" rx="12" ry="6" fill="#4a7c3a" transform="rotate(-32 97 303)"/>
+<ellipse cx="119" cy="295" rx="12" ry="6" fill="#4a7c3a" transform="rotate(32 119 295)"/>
+<circle cx="108" cy="287" r="6" fill="#4a7c3a"/>
+<text x="108" y="273" text-anchor="middle" font-family="monospace" font-size="12" fill="#33401f">9,2kg</text>
+<rect x="83" y="344" width="50" height="30" rx="3" fill="#c9a86a" stroke="#8a6d3b"/>
+<text x="108" y="363" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#4a3a1e">alface_kg</text>
+<path d="M 164 330 C 160 310, 168 310, 164 290" stroke="#4a7c3a" stroke-width="4" fill="none" stroke-linecap="round"/>
+<ellipse cx="153" cy="306" rx="12" ry="6" fill="#4a7c3a" transform="rotate(-32 153 306)"/>
+<ellipse cx="175" cy="298" rx="12" ry="6" fill="#4a7c3a" transform="rotate(32 175 298)"/>
+<circle cx="164" cy="290" r="6" fill="#4a7c3a"/>
+<text x="164" y="276" text-anchor="middle" font-family="monospace" font-size="12" fill="#33401f">7,3kg</text>
+<rect x="139" y="344" width="50" height="30" rx="3" fill="#c9a86a" stroke="#8a6d3b"/>
+<text x="164" y="363" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#4a3a1e">cenoura_kg</text>
+<path d="M 220 330 C 216 283.5, 224 283.5, 220 237" stroke="#4a7c3a" stroke-width="4" fill="none" stroke-linecap="round"/>
+<ellipse cx="209" cy="253" rx="12" ry="6" fill="#4a7c3a" transform="rotate(-32 209 253)"/>
+<ellipse cx="231" cy="245" rx="12" ry="6" fill="#4a7c3a" transform="rotate(32 231 245)"/>
+<circle cx="220" cy="237" r="6" fill="#4a7c3a"/>
+<text x="220" y="223" text-anchor="middle" font-family="monospace" font-size="12" fill="#33401f">35kg</text>
+<rect x="195" y="344" width="50" height="30" rx="3" fill="#c9a86a" stroke="#8a6d3b"/>
+<text x="220" y="363" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#4a3a1e">total_horta</text>
+<path d="M 276 330 C 272 306, 280 306, 276 282" stroke="#4a7c3a" stroke-width="4" fill="none" stroke-linecap="round"/>
+<ellipse cx="265" cy="298" rx="12" ry="6" fill="#4a7c3a" transform="rotate(-32 265 298)"/>
+<ellipse cx="287" cy="290" rx="12" ry="6" fill="#4a7c3a" transform="rotate(32 287 290)"/>
+<circle cx="276" cy="282" r="6" fill="#4a7c3a"/>
+<text x="276" y="268" text-anchor="middle" font-family="monospace" font-size="12" fill="#33401f">11,67kg</text>
+<rect x="251" y="344" width="50" height="30" rx="3" fill="#c9a86a" stroke="#8a6d3b"/>
+<text x="276" y="363" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#4a3a1e">media_horta</text>
+<path d="M 332 330 C 328 295.5, 336 295.5, 332 261" stroke="#c97b2d" stroke-width="4" fill="none" stroke-linecap="round"/>
+<ellipse cx="321" cy="277" rx="12" ry="6" fill="#c97b2d" transform="rotate(-32 321 277)"/>
+<ellipse cx="343" cy="269" rx="12" ry="6" fill="#c97b2d" transform="rotate(32 343 269)"/>
+<circle cx="332" cy="261" r="6" fill="#c97b2d"/>
+<text x="332" y="247" text-anchor="middle" font-family="monospace" font-size="12" fill="#33401f">22,4kg</text>
+<rect x="307" y="344" width="50" height="30" rx="3" fill="#c9a86a" stroke="#8a6d3b"/>
+<text x="332" y="363" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#4a3a1e">laranja_kg</text>
+<path d="M 388 330 C 384 302, 392 302, 388 274" stroke="#c97b2d" stroke-width="4" fill="none" stroke-linecap="round"/>
+<ellipse cx="377" cy="290" rx="12" ry="6" fill="#c97b2d" transform="rotate(-32 377 290)"/>
+<ellipse cx="399" cy="282" rx="12" ry="6" fill="#c97b2d" transform="rotate(32 399 282)"/>
+<circle cx="388" cy="274" r="6" fill="#c97b2d"/>
+<text x="388" y="260" text-anchor="middle" font-family="monospace" font-size="12" fill="#33401f">15,6kg</text>
+<rect x="363" y="344" width="50" height="30" rx="3" fill="#c9a86a" stroke="#8a6d3b"/>
+<text x="388" y="363" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#4a3a1e">banana_kg</text>
+<path d="M 444 330 C 440 281, 448 281, 444 232" stroke="#c97b2d" stroke-width="4" fill="none" stroke-linecap="round"/>
+<ellipse cx="433" cy="248" rx="12" ry="6" fill="#c97b2d" transform="rotate(-32 433 248)"/>
+<ellipse cx="455" cy="240" rx="12" ry="6" fill="#c97b2d" transform="rotate(32 455 240)"/>
+<circle cx="444" cy="232" r="6" fill="#c97b2d"/>
+<text x="444" y="218" text-anchor="middle" font-family="monospace" font-size="12" fill="#33401f">38kg</text>
+<rect x="419" y="344" width="50" height="30" rx="3" fill="#c9a86a" stroke="#8a6d3b"/>
+<text x="444" y="363" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#4a3a1e">total_pomar</text>
+<path d="M 500 330 C 496 247.5, 504 247.5, 500 165" stroke="#c97b2d" stroke-width="4" fill="none" stroke-linecap="round"/>
+<ellipse cx="489" cy="181" rx="12" ry="6" fill="#c97b2d" transform="rotate(-32 489 181)"/>
+<ellipse cx="511" cy="173" rx="12" ry="6" fill="#c97b2d" transform="rotate(32 511 173)"/>
+<circle cx="500" cy="165" r="6" fill="#c97b2d"/>
+<text x="500" y="151" text-anchor="middle" font-family="monospace" font-size="12" fill="#33401f">73kg</text>
+<rect x="475" y="344" width="50" height="30" rx="3" fill="#c9a86a" stroke="#8a6d3b"/>
+<text x="500" y="363" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#4a3a1e">total_geral</text>
+<path d="M 556 330 C 552 222, 560 222, 556 114" stroke="#c97b2d" stroke-width="4" fill="none" stroke-linecap="round"/>
+<ellipse cx="545" cy="130" rx="12" ry="6" fill="#c97b2d" transform="rotate(-32 545 130)"/>
+<ellipse cx="567" cy="122" rx="12" ry="6" fill="#c97b2d" transform="rotate(32 567 122)"/>
+<circle cx="556" cy="114" r="6" fill="#c97b2d"/>
+<text x="556" y="100" text-anchor="middle" font-family="monospace" font-size="12" fill="#33401f">100kg</text>
+<rect x="531" y="344" width="50" height="30" rx="3" fill="#c9a86a" stroke="#8a6d3b"/>
+<text x="556" y="363" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#4a3a1e">meta_kg</text>
+<path d="M 612 330 C 608 247.5, 616 247.5, 612 165" stroke="#c97b2d" stroke-width="4" fill="none" stroke-linecap="round"/>
+<ellipse cx="601" cy="181" rx="12" ry="6" fill="#c97b2d" transform="rotate(-32 601 181)"/>
+<ellipse cx="623" cy="173" rx="12" ry="6" fill="#c97b2d" transform="rotate(32 623 173)"/>
+<circle cx="612" cy="165" r="6" fill="#c97b2d"/>
+<text x="612" y="151" text-anchor="middle" font-family="monospace" font-size="12" fill="#33401f">73%</text>
+<rect x="587" y="344" width="50" height="30" rx="3" fill="#c9a86a" stroke="#8a6d3b"/>
+<text x="612" y="363" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#4a3a1e">percentual_meta</text>
+<path d="M 668 330 C 664 305, 672 305, 668 280" stroke="#3a6b8c" stroke-width="4" fill="none" stroke-linecap="round"/>
+<ellipse cx="657" cy="296" rx="12" ry="6" fill="#3a6b8c" transform="rotate(-32 657 296)"/>
+<ellipse cx="679" cy="288" rx="12" ry="6" fill="#3a6b8c" transform="rotate(32 679 288)"/>
+<circle cx="668" cy="280" r="6" fill="#3a6b8c"/>
+<text x="668" y="266" text-anchor="middle" font-family="monospace" font-size="12" fill="#33401f">12,8mm</text>
+<rect x="643" y="344" width="50" height="30" rx="3" fill="#c9a86a" stroke="#8a6d3b"/>
+<text x="668" y="363" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#4a3a1e">chuva_mm</text>
+<path d="M 724 330 C 720 291, 728 291, 724 252" stroke="#3a6b8c" stroke-width="4" fill="none" stroke-linecap="round"/>
+<ellipse cx="713" cy="268" rx="12" ry="6" fill="#3a6b8c" transform="rotate(-32 713 268)"/>
+<ellipse cx="735" cy="260" rx="12" ry="6" fill="#3a6b8c" transform="rotate(32 735 260)"/>
+<circle cx="724" cy="252" r="6" fill="#3a6b8c"/>
+<text x="724" y="238" text-anchor="middle" font-family="monospace" font-size="12" fill="#33401f">27,5°C</text>
+<rect x="699" y="344" width="50" height="30" rx="3" fill="#c9a86a" stroke="#8a6d3b"/>
+<text x="724" y="363" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#4a3a1e">temperatura_c</text>
+<path d="M 780 330 C 776 252.5, 784 252.5, 780 175" stroke="#3a6b8c" stroke-width="4" fill="none" stroke-linecap="round"/>
+<ellipse cx="769" cy="191" rx="12" ry="6" fill="#3a6b8c" transform="rotate(-32 769 191)"/>
+<ellipse cx="791" cy="183" rx="12" ry="6" fill="#3a6b8c" transform="rotate(32 791 183)"/>
+<circle cx="780" cy="175" r="6" fill="#3a6b8c"/>
+<text x="780" y="161" text-anchor="middle" font-family="monospace" font-size="12" fill="#33401f">68%</text>
+<rect x="755" y="344" width="50" height="30" rx="3" fill="#c9a86a" stroke="#8a6d3b"/>
+<text x="780" y="363" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#4a3a1e">umidade_pct</text>
+<text x="32" y="406" font-family="monospace" font-size="12" fill="#e8dcc0">14 células · 5 fórmulas · 4 regas (atualizações) · última 2026-12-15T12:00:00-03:00 · demo simulada, offline</text>
+</svg>
